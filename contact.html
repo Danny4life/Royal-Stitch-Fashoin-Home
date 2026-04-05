@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FLUX – Contact</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-content">
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">FLUX</a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Trustees</a></li>
+      <li><a href="collections.html">Collections</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-title-block animate-title">
+      <span class="page-title-top">Contact</span>
+      <span class="page-title-script">FLUX</span>
+    </div>
+  </div>
+
+  <!-- CONTACT LAYOUT -->
+  <div class="contact-layout">
+
+    <!-- Left: Info -->
+    <div class="contact-info fade-in">
+      <h2>Get In Touch With Us</h2>
+      <p>Fill and complete the form to reach out to us</p>
+
+      <div class="contact-item">
+        <div class="contact-icon">🏠</div>
+        <div>
+          <p class="contact-item-title">Our Location</p>
+          <p class="contact-item-text">Zone 1 Wilmington, DE 19804,<br>United States</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div>
+          <p class="contact-item-title">Phone No</p>
+          <p class="contact-item-text">+234 – 7022 – 349 – 585</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">✉️</div>
+        <div>
+          <p class="contact-item-title">Email Address</p>
+          <p class="contact-item-text">Liinx@gmail.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="contact-form-wrapper fade-in">
+      <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+        <input type="text" id="fname" placeholder="Your Name" />
+        <span class="error-msg" id="err-fname"></span>
+        <input type="email" id="femail" placeholder="Your Email" />
+        <span class="error-msg" id="err-femail"></span>
+        <input type="tel" id="fphone" placeholder="Your Phone" />
+        <span class="error-msg" id="err-fphone"></span>
+        <textarea id="fmessage" placeholder="Your Message"></textarea>
+        <span class="error-msg" id="err-fmessage"></span>
+        <button type="submit" class="btn">Lets Chat</button>
+        <div class="form-success" id="formSuccess">
+          ✓ Message sent successfully! We'll be in touch soon.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- APPOINTMENT SECTION -->
+  <section class="section" style="padding-top:0;">
+    <div style="max-width:700px;margin:0 auto;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);padding:2.5rem;">
+      <h2 style="font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--white);margin-bottom:0.5rem;">Book an Appointment</h2>
+      <p style="font-family:'Space Mono',monospace;font-size:0.7rem;letter-spacing:0.08em;color:rgba(255,255,255,0.5);margin-bottom:2rem;">Schedule a personal styling session or consultation</p>
+
+      <form class="contact-form" id="apptForm" onsubmit="submitAppt(event)" style="display:grid;grid-template-columns:1fr 1fr;gap:0 1rem;">
+        <input type="text" placeholder="Full Name" style="grid-column:1/-1;" id="aname"/>
+        <input type="date" id="adate" style="color:#6b5b7a;"/>
+        <input type="time" id="atime" style="color:#6b5b7a;"/>
+        <select id="aservice" style="padding:1rem 1.2rem;border:1.5px solid #e8e0f0;font-family:'Cormorant Garamond',serif;font-size:1rem;color:#6b5b7a;margin-bottom:1rem;outline:none;background:white;grid-column:1/-1;">
+          <option value="">Select Service Type</option>
+          <option>Personal Styling Session</option>
+          <option>Wardrobe Consultation</option>
+          <option>Custom Design Consultation</option>
+          <option>Event Styling</option>
+          <option>Bridal Consultation</option>
+        </select>
+        <button type="submit" class="btn" style="grid-column:1/-1;width:100%;padding:1rem;background:transparent;border:1.5px solid var(--accent-violet);color:var(--accent-violet);font-family:'Space Mono',monospace;font-size:0.8rem;letter-spacing:0.1em;cursor:pointer;transition:all 0.3s ease;">
+          Confirm Appointment
+        </button>
+        <div class="form-success" id="apptSuccess" style="grid-column:1/-1;">
+          ✓ Appointment booked! We'll confirm via email shortly.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- EVENT SLIDER -->
+  <div class="event-banner-wrapper">
+    <button class="slider-nav slider-prev" onclick="changeSlide(-1)">&#8592;</button>
+    <div class="event-slider">
+      <div class="event-slide active">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500&q=80" alt="Event" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">The Biggest Fashion<br>Event Coming Soon</h3>
+          <p class="event-subtitle">Join us on the Saturday of this month</p>
+          <a href="collections.html" class="btn btn-purple">Full Collection</a>
+        </div>
+      </div>
+      <div class="event-slide">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Event 2" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">Summer Gala<br>Collection Launch</h3>
+          <p class="event-subtitle">June 15, 2025 – Exclusive Preview Night</p>
+          <a href="events.html" class="btn btn-purple">View Events</a>
+        </div>
+      </div>
+    </div>
+    <button class="slider-nav slider-next" onclick="changeSlide(1)">&#8594;</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">FLUX</span>
+    <span class="footer-text">© 2025 FLUX Fashion House. All rights reserved.</span>
+  </footer>
+
+  <style>
+    .error-msg {
+      display: block;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.65rem;
+      color: #e53e3e;
+      margin-top: -0.7rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.03em;
+    }
+  </style>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.event-slide');
+    function changeSlide(dir) {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + dir + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    setInterval(() => changeSlide(1), 5000);
+
+    // Form validation
+    function submitForm(e) {
+      e.preventDefault();
+      let valid = true;
+
+      const name = document.getElementById('fname').value.trim();
+      const email = document.getElementById('femail').value.trim();
+      const phone = document.getElementById('fphone').value.trim();
+      const msg = document.getElementById('fmessage').value.trim();
+
+      document.getElementById('err-fname').textContent = '';
+      document.getElementById('err-femail').textContent = '';
+      document.getElementById('err-fphone').textContent = '';
+      document.getElementById('err-fmessage').textContent = '';
+
+      if (!name) { document.getElementById('err-fname').textContent = '✕ Name is required'; valid = false; }
+      if (!email || !/\S+@\S+\.\S+/.test(email)) { document.getElementById('err-femail').textContent = '✕ Valid email required'; valid = false; }
+      if (!phone) { document.getElementById('err-fphone').textContent = '✕ Phone number is required'; valid = false; }
+      if (!msg) { document.getElementById('err-fmessage').textContent = '✕ Message is required'; valid = false; }
+
+      if (valid) {
+        document.getElementById('formSuccess').style.display = 'block';
+        document.getElementById('contactForm').reset();
+        setTimeout(() => { document.getElementById('formSuccess').style.display = 'none'; }, 5000);
+      }
+    }
+
+    function submitAppt(e) {
+      e.preventDefault();
+      const name = document.getElementById('aname').value.trim();
+      const date = document.getElementById('adate').value;
+      const service = document.getElementById('aservice').value;
+      if (name && date && service) {
+        document.getElementById('apptSuccess').style.display = 'block';
+        document.getElementById('apptForm').reset();
+        setTimeout(() => { document.getElementById('apptSuccess').style.display = 'none'; }, 5000);
+      } else {
+        alert('Please fill in all required fields.');
+      }
+    }
+  </script>
+</body>
+</html>

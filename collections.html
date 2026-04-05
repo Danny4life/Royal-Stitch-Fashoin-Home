@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FLUX – Collections</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-content">
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">FLUX</a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Trustees</a></li>
+      <li><a href="collections.html" class="active">Collections</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-title-block animate-title">
+      <span class="page-title-top">Collections</span>
+      <span class="page-title-script">Page</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="section">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">All</button>
+      <button class="filter-btn" onclick="filterProducts('ladies', this)">Ladies</button>
+      <button class="filter-btn" onclick="filterProducts('girls', this)">Girls</button>
+      <button class="filter-btn" onclick="filterProducts('women', this)">Women</button>
+      <button class="filter-btn" onclick="filterProducts('accessories', this)">Accessories</button>
+    </div>
+
+    <div class="grid-3 fade-in" id="productsGrid">
+
+      <div class="card" data-category="ladies">
+        <img class="card-img" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="DC Pro Bags For Ladies"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Ladies</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="girls">
+        <img class="card-img" src="https://images.unsplash.com/photo-1584917865442-de89be371e8c?w=400&q=80" alt="DC Pro Bags For Girls"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Girls</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="women">
+        <img class="card-img" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&q=80" alt="DC Pro Bags For Women"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Women</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="ladies">
+        <img class="card-img" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Luxury Tote For Ladies"/>
+        <div class="card-body">
+          <p class="card-title">Luxury Tote For Ladies</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="girls">
+        <img class="card-img" src="https://images.unsplash.com/photo-1584917865442-de89be371e8c?w=400&q=80" alt="Mini Satchel For Girls"/>
+        <div class="card-body">
+          <p class="card-title">Mini Satchel For Girls</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="women">
+        <img class="card-img" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&q=80" alt="Classic Tote For Women"/>
+        <div class="card-body">
+          <p class="card-title">Classic Tote For Women</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="accessories">
+        <img class="card-img" src="https://images.unsplash.com/photo-1599458448510-59aecaea4752?w=400&q=80" alt="Silk Scarf Collection"/>
+        <div class="card-body">
+          <p class="card-title">Silk Scarf Collection</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="accessories">
+        <img class="card-img" src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=400&q=80" alt="Gold Chain Accessories"/>
+        <div class="card-body">
+          <p class="card-title">Gold Chain Accessories</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+      <div class="card" data-category="ladies">
+        <img class="card-img" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Evening Clutch For Ladies"/>
+        <div class="card-body">
+          <p class="card-title">Evening Clutch For Ladies</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="full-collection-row">
+      <div class="line"></div>
+      <a href="#" class="btn btn-outline">Full Collection</a>
+    </div>
+  </section>
+
+  <!-- EVENT SLIDER -->
+  <div class="event-banner-wrapper">
+    <button class="slider-nav slider-prev" onclick="changeSlide(-1)">&#8592;</button>
+    <div class="event-slider">
+      <div class="event-slide active">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500&q=80" alt="Event" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">The Biggest Fashion<br>Event Coming Soon</h3>
+          <p class="event-subtitle">Join us on the Saturday of this month</p>
+          <a href="collections.html" class="btn btn-purple">Full Collection</a>
+        </div>
+      </div>
+      <div class="event-slide">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Event 2" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">Summer Gala<br>Collection Launch</h3>
+          <p class="event-subtitle">June 15, 2025 – Exclusive Preview Night</p>
+          <a href="events.html" class="btn btn-purple">View Events</a>
+        </div>
+      </div>
+    </div>
+    <button class="slider-nav slider-next" onclick="changeSlide(1)">&#8594;</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">FLUX</span>
+    <span class="footer-text">© 2025 FLUX Fashion House. All rights reserved.</span>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.event-slide');
+    function changeSlide(dir) {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + dir + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    setInterval(() => changeSlide(1), 5000);
+
+    // Filter products
+    function filterProducts(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cards = document.querySelectorAll('#productsGrid .card');
+      cards.forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'block';
+          card.style.animation = 'fadeInDown 0.4s ease forwards';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

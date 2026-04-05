@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FLUX – Board of Trustees</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <style>
+    .trustee-modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(10,0,20,0.85);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+    }
+    .trustee-modal-overlay.open { display: flex; }
+    .trustee-modal {
+      background: var(--white);
+      color: var(--text-dark);
+      max-width: 460px;
+      width: 90%;
+      padding: 2.5rem;
+      position: relative;
+      animation: fadeInDown 0.3s ease;
+    }
+    .trustee-modal img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: top;
+      margin-bottom: 1.2rem;
+    }
+    .trustee-modal h3 {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--deep-purple);
+      margin-bottom: 0.3rem;
+    }
+    .trustee-modal .role {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      color: var(--accent-violet);
+      font-style: italic;
+      margin-bottom: 0.8rem;
+    }
+    .trustee-modal p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+    .modal-close:hover { color: var(--deep-purple); }
+  </style>
+</head>
+<body>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-content">
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">FLUX</a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">Trustees</a></li>
+      <li><a href="collections.html">Collections</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="page-title-block animate-title">
+      <span class="page-title-top">Board of</span>
+      <span class="page-title-script">Trustees</span>
+    </div>
+  </div>
+
+  <!-- TRUSTEES GRID -->
+  <section class="section">
+    <div class="grid-3 fade-in" id="trusteesGrid">
+
+      <div class="trustee-card" onclick="openModal(0)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1772613839/trustee1_x39qpw.jpg" alt="Segun Osiki"/>
+        <div class="card-body">
+          <p class="trustee-name">Segun Osiki</p>
+          <p class="trustee-role">Chairman</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(1)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1772614124/trustee2_u9t8p0.jpg" alt="Nnabo feanyichukwu David"/>
+        <div class="card-body">
+          <p class="trustee-name">feanyichukwu David </p>
+          <p class="trustee-role">Vice Chairman</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(2)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1772614382/trustee3_pyl5br.jpg" alt="Bilikisu Muhammad Musa "/>
+        <div class="card-body">
+          <p class="trustee-name">Bilikisu Muhammad Musa </p>
+          <p class="trustee-role">Creative Director</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(3)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1775377799/timo_bhbetr.jpg" alt="TIMAKI EBIMOBO-OWEI"/>
+        <div class="card-body">
+          <p class="trustee-name">TIMAKI EBIMOBO-OWEI</p>
+          <p class="trustee-role">Head of Design</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(4)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1775377980/abbas_v7lhas.jpg" alt="Muhammad Abbas"/>
+        <div class="card-body">
+          <p class="trustee-name">Muhammad Abbas</p>
+          <p class="trustee-role">Brand Strategist</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(5)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1775378136/obi_tegqo0.jpg" alt="Obinna KindGod "/>
+        <div class="card-body">
+          <p class="trustee-name">Obinna KindGod </p>
+          <p class="trustee-role">Finance Director</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(6)">
+        <img src="https://res.cloudinary.com/dxvrgukbs/image/upload/v1775378250/pedro_vxrhdr.jpg" alt="Pedro"/>
+        <div class="card-body">
+          <p class="trustee-name">Pedro E.</p>
+          <p class="trustee-role">Operations Lead</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(7)">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80" alt="Chinwe Ugo"/>
+        <div class="card-body">
+          <p class="trustee-name">Chinwe Ugo</p>
+          <p class="trustee-role">Marketing Director</p>
+        </div>
+      </div>
+
+      <div class="trustee-card" onclick="openModal(8)">
+        <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&q=80" alt="Tobenna Ilo"/>
+        <div class="card-body">
+          <p class="trustee-name">Tobenna Ilo</p>
+          <p class="trustee-role">Tech & Digital</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EVENT SLIDER -->
+  <div class="event-banner-wrapper">
+    <button class="slider-nav slider-prev" onclick="changeSlide(-1)">&#8592;</button>
+    <div class="event-slider">
+      <div class="event-slide active">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500&q=80" alt="Event" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">The Biggest Fashion<br>Event Coming Soon</h3>
+          <p class="event-subtitle">Join us on the Saturday of this month</p>
+          <a href="collections.html" class="btn btn-purple">Full Collection</a>
+        </div>
+      </div>
+      <div class="event-slide">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Event 2" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">Summer Gala<br>Collection Launch</h3>
+          <p class="event-subtitle">June 15, 2025 – Exclusive Preview Night</p>
+          <a href="events.html" class="btn btn-purple">View Events</a>
+        </div>
+      </div>
+    </div>
+    <button class="slider-nav slider-next" onclick="changeSlide(1)">&#8594;</button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">FLUX</span>
+    <span class="footer-text">© 2025 FLUX Fashion House. All rights reserved.</span>
+  </footer>
+
+  <!-- TRUSTEE MODAL -->
+  <div class="trustee-modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+    <div class="trustee-modal" id="trusteeModal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <img id="modalImg" src="" alt=""/>
+      <h3 id="modalName"></h3>
+      <p class="role" id="modalRole"></p>
+      <p id="modalBio"></p>
+    </div>
+  </div>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.event-slide');
+    function changeSlide(dir) {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + dir + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    setInterval(() => changeSlide(1), 5000);
+
+    const trustees = [
+      { name: 'Obinna Nwazue', role: 'Chairman', bio: 'Obinna is the founding chairman of FLUX Fashion House, bringing over 15 years of experience in luxury fashion and brand development across West Africa.', img: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&q=80' },
+      { name: 'Chukwuemeka Eze', role: 'Vice Chairman', bio: 'Chukwuemeka oversees strategic partnerships and business development, having worked with leading fashion houses across Europe and Africa.', img: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&q=80' },
+      { name: 'Adaeze Okonkwo', role: 'Creative Director', bio: 'Adaeze leads the creative vision of FLUX, with a background in haute couture and editorial fashion design from Paris and Lagos.', img: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80' },
+      { name: 'Emeka Okafor', role: 'Head of Design', bio: 'Emeka brings meticulous craftsmanship to every collection, trained in textile design and pattern making with a passion for African heritage.', img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80' },
+      { name: 'Ngozi Abara', role: 'Brand Strategist', bio: 'Ngozi shapes the FLUX brand narrative, with expertise in luxury marketing and digital brand strategy across global markets.', img: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80' },
+      { name: 'Ikenna Chukwu', role: 'Finance Director', bio: 'Ikenna manages the financial health of FLUX, ensuring sustainable growth while maintaining the highest standards of operational excellence.', img: 'https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=400&q=80' },
+      { name: 'Uchenna Mbah', role: 'Operations Lead', bio: 'Uchenna oversees day-to-day operations and supply chain, ensuring that every FLUX product meets its quality promise from concept to delivery.', img: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&q=80' },
+      { name: 'Chinwe Ugo', role: 'Marketing Director', bio: 'Chinwe drives FLUX\'s marketing campaigns, blending traditional elegance with contemporary digital strategies to reach global audiences.', img: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80' },
+      { name: 'Tobenna Ilo', role: 'Tech & Digital', bio: 'Tobenna leads the digital transformation of FLUX, building platforms that bring fashion closer to customers through technology and innovation.', img: 'https://images.unsplash.com/photo-1463453091185-61582044d556?w=400&q=80' },
+    ];
+
+    function openModal(i) {
+      const t = trustees[i];
+      document.getElementById('modalImg').src = t.img;
+      document.getElementById('modalName').textContent = t.name;
+      document.getElementById('modalRole').textContent = t.role;
+      document.getElementById('modalBio').textContent = t.bio;
+      document.getElementById('modalOverlay').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('open');
+    }
+
+    function closeModalOutside(e) {
+      if (e.target === document.getElementById('modalOverlay')) closeModal();
+    }
+  </script>
+</body>
+</html>

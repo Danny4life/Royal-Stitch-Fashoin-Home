@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FLUX – Fashion For Sale</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-content">
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+      <span>Summer Gala Collection Launch – June 15, 2025</span>
+      <span>Exclusive Members Night – July 3, 2025</span>
+      <span>New Arrivals Every Friday</span>
+      <span>The Biggest Fashion Event Coming Soon</span>
+      <span>Join Us on the Saturday of This Month</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">FLUX</a>
+    <button class="nav-toggle" onclick="toggleNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">Trustees</a></li>
+      <li><a href="collections.html">Collections</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="home-hero">
+    <div class="home-hero-img">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500&q=80" alt="Fashion Model with Shopping Bags"/>
+    </div>
+    <div class="home-hero-text">
+      <h1 class="home-hero-title animate-title">
+        Fashion<br>
+        <span class="script-word">For</span> Sale
+      </h1>
+      <p class="home-hero-desc">
+        Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven phenomenon covering the creation of clothing, footwear, accessories, and jewelry.
+      </p>
+      <div class="hero-btns">
+        <a href="events.html" class="btn btn-outline">Coming Events</a>
+        <a href="collections.html" class="btn btn-filled">Full Collection</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section">
+    <div class="grid-3 fade-in" id="featuredGrid">
+      <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="DC Pro Bags For Ladies"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Ladies</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1584917865442-de89be371e8c?w=400&q=80" alt="DC Pro Bags For Girls"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Girls</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&q=80" alt="DC Pro Bags For Women"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Women</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="DC Pro Bags For Ladies"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Ladies</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1584917865442-de89be371e8c?w=400&q=80" alt="DC Pro Bags For Girls"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Girls</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img class="card-img" src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&q=80" alt="DC Pro Bags For Women"/>
+        <div class="card-body">
+          <p class="card-title">DC Pro Bags For Women</p>
+          <p class="card-desc">Fashion is a dynamic, global industry and cultural, self-expressive, and social-status-driven.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="full-collection-row">
+      <div class="line"></div>
+      <a href="collections.html" class="btn btn-outline">Full Collection</a>
+    </div>
+  </section>
+
+  <!-- EVENT SLIDER -->
+  <div class="event-banner-wrapper">
+    <button class="slider-nav slider-prev" onclick="changeSlide(-1)">&#8592;</button>
+    <div class="event-slider" id="eventSlider">
+      <div class="event-slide active">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=500&q=80" alt="Event" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">The Biggest Fashion<br>Event Coming Soon</h3>
+          <p class="event-subtitle">Join us on the Saturday of this month</p>
+          <a href="collections.html" class="btn btn-purple">Full Collection</a>
+        </div>
+      </div>
+      <div class="event-slide">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80" alt="Event 2" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">Summer Gala<br>Collection Launch</h3>
+          <p class="event-subtitle">June 15, 2025 – Exclusive Preview Night</p>
+          <a href="events.html" class="btn btn-purple">View Events</a>
+        </div>
+      </div>
+      <div class="event-slide">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500&q=80" alt="Event 3" class="event-slide-img"/>
+        <div class="event-slide-content">
+          <h3 class="event-title">Exclusive Members<br>Night</h3>
+          <p class="event-subtitle">July 3, 2025 – RSVP Required</p>
+          <a href="contact.html" class="btn btn-purple">Book Now</a>
+        </div>
+      </div>
+    </div>
+    <button class="slider-nav slider-next" onclick="changeSlide(1)">&#8594;</button>
+  </div>
+
+  <!-- DOM STRUCTURE -->
+  <section class="dom-section">
+    <h2 class="dom-title">DOM Structure – Website Overview</h2>
+    <div class="dom-tree">
+<span class="tag">&lt;html&gt;</span>
+  <span class="tag">&lt;head&gt;</span>
+    <span class="tag">&lt;title&gt;</span><span class="text">FLUX Fashion House</span><span class="tag">&lt;/title&gt;</span>
+    <span class="tag">&lt;link</span> <span class="attr">rel</span>="stylesheet" <span class="attr">href</span>="styles.css"<span class="tag">/&gt;</span>
+  <span class="tag">&lt;/head&gt;</span>
+  <span class="tag">&lt;body&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">class</span>="marquee-bar"<span class="tag">&gt;</span><span class="text"> ...scrolling events... </span><span class="tag">&lt;/div&gt;</span>
+    <span class="tag">&lt;nav</span> <span class="attr">class</span>="navbar"<span class="tag">&gt;</span>
+      <span class="tag">&lt;a</span> <span class="attr">class</span>="nav-logo"<span class="tag">&gt;</span><span class="text">FLUX</span><span class="tag">&lt;/a&gt;</span>
+      <span class="tag">&lt;ul</span> <span class="attr">class</span>="nav-links"<span class="tag">&gt;</span>
+        <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>="index.html"<span class="tag">&gt;</span><span class="text">Home</span><span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+        <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>="about.html"<span class="tag">&gt;</span><span class="text">Trustees</span><span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+        <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>="collections.html"<span class="tag">&gt;</span><span class="text">Collections</span><span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+        <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>="events.html"<span class="tag">&gt;</span><span class="text">Events</span><span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+        <span class="tag">&lt;li&gt;&lt;a</span> <span class="attr">href</span>="contact.html"<span class="tag">&gt;</span><span class="text">Contact</span><span class="tag">&lt;/a&gt;&lt;/li&gt;</span>
+      <span class="tag">&lt;/ul&gt;</span>
+    <span class="tag">&lt;/nav&gt;</span>
+    <span class="tag">&lt;section</span> <span class="attr">class</span>="home-hero"<span class="tag">&gt;</span>
+      <span class="tag">&lt;div</span> <span class="attr">class</span>="home-hero-img"<span class="tag">&gt;</span><span class="text"> ...hero image... </span><span class="tag">&lt;/div&gt;</span>
+      <span class="tag">&lt;div</span> <span class="attr">class</span>="home-hero-text"<span class="tag">&gt;</span><span class="text"> ...title, desc, buttons... </span><span class="tag">&lt;/div&gt;</span>
+    <span class="tag">&lt;/section&gt;</span>
+    <span class="tag">&lt;section</span> <span class="attr">class</span>="section"<span class="tag">&gt;</span>
+      <span class="tag">&lt;div</span> <span class="attr">class</span>="grid-3"<span class="tag">&gt;</span><span class="text"> ...6 product cards... </span><span class="tag">&lt;/div&gt;</span>
+    <span class="tag">&lt;/section&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">class</span>="event-banner-wrapper"<span class="tag">&gt;</span><span class="text"> ...event slider... </span><span class="tag">&lt;/div&gt;</span>
+    <span class="tag">&lt;footer&gt;</span><span class="text"> ...logo, copyright... </span><span class="tag">&lt;/footer&gt;</span>
+  <span class="tag">&lt;/body&gt;</span>
+<span class="tag">&lt;/html&gt;</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-logo">FLUX</span>
+    <span class="footer-text">© 2025 FLUX Fashion House. All rights reserved.</span>
+  </footer>
+
+  <script>
+    // Nav toggle
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Slider
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.event-slide');
+    function changeSlide(dir) {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + dir + slides.length) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    setInterval(() => changeSlide(1), 5000);
+
+    // Typing effect on hero title
+    const heroTitle = document.querySelector('.home-hero-title');
+    if (heroTitle) {
+      heroTitle.style.opacity = '0';
+      setTimeout(() => { heroTitle.style.transition = 'opacity 1s ease'; heroTitle.style.opacity = '1'; }, 300);
+    }
+  </script>
+</body>
+</html>
